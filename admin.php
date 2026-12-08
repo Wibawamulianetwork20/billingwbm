@@ -15,7 +15,7 @@ if (!empty($_GET['logout'])) { $_SESSION = []; session_destroy(); header('Locati
 if (empty($_SESSION['wbm_admin'])):
 ?>
 <!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Admin WBM.NET Payment</title><link rel="stylesheet" href="assets/style.css">
+<title>Admin WBM.NET Payment</title><link rel="stylesheet" href="style.css">
 <body><main class="wrap narrow"><section class="panel"><div class="brand">WBM<span>.NET</span></div><h1>Payment Link Admin</h1><p>Masuk untuk membuat tautan pembayaran pelanggan.</p>
 <?php if ($error): ?><p class="error"><?=h($error)?></p><?php endif; ?>
 <form method="post"><label>Password admin</label><input type="password" name="password" required autocomplete="current-password"><button>Masuk</button></form>

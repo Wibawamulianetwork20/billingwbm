@@ -23,7 +23,7 @@ if (empty($_SESSION['wbm_admin'])):
 $rows = db()->query("SELECT * FROM payment_invoices ORDER BY id DESC LIMIT 30")->fetchAll();
 ?>
 <!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>WBM.NET Payment Admin</title><link rel="stylesheet" href="assets/style.css">
+<title>WBM.NET Payment Admin</title><link rel="stylesheet" href="style.css">
 <body><main class="wrap"><header class="top"><div><div class="brand">WBM<span>.NET</span></div><small>Payment Link Management</small></div><a href="?logout=1">Keluar</a></header>
 <section class="panel"><h1>Buat payment link</h1><p>Form sementara untuk uji coba mandiri. Integrasi e-Billing.id dapat ditambahkan setelah API dari penyedia tersedia.</p>
 <form method="post" action="create.php" class="grid">
